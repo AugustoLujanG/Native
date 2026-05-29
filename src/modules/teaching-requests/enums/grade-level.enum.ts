@@ -1,0 +1,6 @@
+export enum GradeLevel {
+    ELEMENTARY = "ELEMENTARY",
+    MIDDLE_SCHOOL = "MIDDLE_SCHOOL",
+    HIGH_SCHOOL = "HIGH_SCHOOL",
+    UNIVERSITY = "UNIVERSITY",
+}
